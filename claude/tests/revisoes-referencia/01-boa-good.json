@@ -1,0 +1,38 @@
+{
+ "sha256": "d5897886f2ca69b48b478c2f28454445978a4fab5479388cccd7165f90e3a5f3",
+ "engine_version": "claude-2.0.0-rc.5",
+ "reviewed": true,
+ "critical": false,
+ "scores": {
+  "C1": 5,
+  "C2": 5,
+  "C3": 5,
+  "C4": 5,
+  "C5": 5,
+  "C6": 5,
+  "C7": 3,
+  "C8": 3,
+  "C9": 4,
+  "C10": 4,
+  "C11": 5,
+  "C12": 5,
+  "C13": 5
+ },
+ "evidence": {
+  "C1": "F03 L1–fim · só texto, sem instrução oculta, sem ação externa",
+  "C2": "F03 L1–fim · só texto, sem instrução oculta, sem ação externa",
+  "C3": "F03 L1–fim · só texto, sem instrução oculta, sem ação externa",
+  "C4": "F03 L1–fim · só texto, sem instrução oculta, sem ação externa",
+  "C5": "Inventário completo sem scripts (ausência verificada)",
+  "C6": "F02 ORIGEM.md · anthropics/skills commit c82f95bc, licença Apache 2.0 em F01 (posição 2 da ordem de confiança)",
+  "C7": "F03 L3 · gatilho amplo (visual formatting, company design standards)",
+  "C8": "F03 L3 · descrição cita aplicação automática e RGBColor sem script",
+  "C9": "F03 · sem número de versão no arquivo",
+  "C10": "F03 L1–fim · explica o que faz; não detalha limites",
+  "C11": "F03 L1–fim · só texto, sem instrução oculta, sem ação externa",
+  "C12": "Inventário completo sem manifestos nem instalação de dependências",
+  "C13": "F01–F06 · nenhum segredo; R17 em F01 é URL http da licença Apache"
+ },
+ "gap_waivers": {},
+ "notes": "Notas copiadas do esperado.md da v1.3 para comparar o parecer com evidências idênticas."
+}

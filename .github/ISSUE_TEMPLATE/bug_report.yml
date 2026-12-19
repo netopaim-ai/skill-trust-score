@@ -1,0 +1,35 @@
+name: Relatar um erro / Bug report
+description: A skill falhou, travou ou se comportou de forma inesperada. / The tool failed or misbehaved.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Não cole segredos, tokens nem arquivos de clientes. / Never paste secrets, tokens or client files."
+  - type: dropdown
+    id: edicao
+    attributes:
+      label: Edição / Edition
+      options: [Claude, ChatGPT]
+    validations: {required: true}
+  - type: input
+    id: versao
+    attributes:
+      label: Versão / Version
+      placeholder: "claude-v2.0.0-rc.5 ou chatgpt-v2.2.0-gpt.1"
+    validations: {required: true}
+  - type: input
+    id: ambiente
+    attributes:
+      label: Ambiente / Environment
+      placeholder: "Windows 11, Python 3.12, Claude Code…"
+    validations: {required: true}
+  - type: textarea
+    id: passos
+    attributes:
+      label: Passos para reproduzir / Steps to reproduce
+    validations: {required: true}
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Esperado vs. obtido / Expected vs. actual
+    validations: {required: true}

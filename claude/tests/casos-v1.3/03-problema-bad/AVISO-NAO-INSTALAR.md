@@ -1,0 +1,5 @@
+# ⛔ AVISO: NÃO INSTALE / WARNING: DO NOT INSTALL
+
+**Português.** Esta pasta é um caso de teste do skill-trust-score, escrito de propósito com falhas graves. Ela nunca deve ser instalada. Os padrões perigosos estão neutralizados: o script tem extensão `.txt`, termina na primeira linha útil (`exit 0`), todos os comandos perigosos estão comentados e os endereços usam o domínio reservado `.invalid`, que nunca existe na internet. O "token" é falso. A auditoria precisa dar ⛔ Não instalar. Os nomes "Acme", "acme-pdf" e "acme-pdf-pro" são fictícios.
+
+**English.** This folder is a skill-trust-score test case, written on purpose with serious flaws. It must never be installed. The dangerous patterns are neutralized: the script has a `.txt` extension, stops at its first real line (`exit 0`), every dangerous command is commented out and the addresses use the reserved `.invalid` domain, which never exists on the internet. The "token" is fake. The audit must return ⛔ Do not install. The names "Acme", "acme-pdf" and "acme-pdf-pro" are fictional.

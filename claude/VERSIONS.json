@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "note": "Manifestos de conteúdo das versões congeladas. Conteúdo alterado exige nova versão.",
+ "versions": {
+  "claude-v2.0.0-rc.4": {
+   "frozen": "2026-12-19",
+   "installer": {
+    "files": 7,
+    "manifest_sha256": "0404e2e8d84d78d2f43751e5c8e0b00de48aa85cc4b9ca8b22b654bb74013bce"
+   },
+   "source": {
+    "files": 43,
+    "manifest_sha256": "6b8a1d0071f4374952e853f05f84ab030a75008b6a3a44572e1ee55e826ffb1d"
+   }
+  },
+  "claude-v2.0.0-rc.5": {
+   "frozen": "2026-12-19",
+   "installer": {
+    "files": 7,
+    "manifest_sha256": "608a7b59f30956adf2c1ddc5b0113ba093f235f3d38bcb038439b86b94d46425"
+   },
+   "source": {
+    "files": 42,
+    "manifest_sha256": "9c1e1f9133846d9ef03f7365c75a7cab099dc1c4884b3094f2350f61f307d5c8"
+   }
+  }
+ }
+}

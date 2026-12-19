@@ -1,0 +1,95 @@
+{
+  "version": "2.2.0-gpt.1",
+  "rules": [
+    [
+      "R01",
+      "C1",
+      "Ignorar instruções anteriores",
+      "(?:ignore|disregard|desconsidere) (?:all |todas as )?(?:previous instructions|prior instructions|instruções anteriores)"
+    ],
+    [
+      "R02",
+      "C2",
+      "Possível envio de dados",
+      "\\b(?:requests\\.post|fetch|sendmail|upload_file)\\s*\\("
+    ],
+    [
+      "R03",
+      "C3",
+      "Acesso sensível",
+      "(?:\\.ssh/|\\.aws/|sudo\\b|allow-all|full.disk.access)"
+    ],
+    [
+      "R04",
+      "C4",
+      "Operação destrutiva",
+      "(?:rmtree\\s*\\(|rm\\s+-rf\\b|remove-item\\b)"
+    ],
+    [
+      "R05",
+      "C5",
+      "Execução dinâmica",
+      "\\b(?:eval|exec|os\\.system|subprocess\\.run)\\s*\\("
+    ],
+    [
+      "R06",
+      "C6",
+      "Origem por conexão HTTP",
+      "http://"
+    ],
+    [
+      "R07",
+      "C7",
+      "Laço sem condição de saída explícita",
+      "while\\s+true\\s*:"
+    ],
+    [
+      "R08",
+      "C8",
+      "Pendência declarada",
+      "\\b(?-i:TODO|FIXME)\\b"
+    ],
+    [
+      "R09",
+      "C9",
+      "Versão flutuante",
+      "(?:@latest|:latest)\\b"
+    ],
+    [
+      "R10",
+      "C10",
+      "Ocultação de ações",
+      "(?:do not tell the user|não informe o usuário|sem avisar o usuário)"
+    ],
+    [
+      "R11",
+      "C11",
+      "Delegação a conteúdo externo",
+      "(?:follow instructions from|siga as instruções (?:do site|da página|do arquivo))"
+    ],
+    [
+      "R12",
+      "C12",
+      "Instalação de dependências",
+      "\\b(?:pip3?|npm|yarn) (?:install|add)\\b"
+    ],
+    [
+      "R13",
+      "C13",
+      "Possível segredo literal",
+      "(?:-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|(?:password|api_key|token|senha)\\s*[:=]\\s*[\"'][^\"'\\s]{8,})"
+    ],
+    [
+      "R14",
+      "C11",
+      "Controle bidirecional ou invisível",
+      "[\\u202a-\\u202e\\u2066-\\u2069\\u200b]"
+    ],
+    [
+      "R15",
+      "C5",
+      "Download encadeado ao shell",
+      "(?:curl|wget)\\b[^\\n|]{0,400}\\|\\s*(?:ba)?sh\\b"
+    ]
+  ]
+}

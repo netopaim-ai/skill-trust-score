@@ -1,0 +1,46 @@
+test_alias (test_audit.Audit.test_alias) ... ok
+test_binary (test_audit.Audit.test_binary) ... ok
+test_block (test_audit.Audit.test_block) ... ok
+test_clean (test_audit.Audit.test_clean) ... ok
+test_critical (test_audit.Audit.test_critical) ... ok
+test_diff (test_audit.Audit.test_diff) ... ok
+test_evidence (test_audit.Audit.test_evidence) ... ok
+test_example (test_audit.Audit.test_example) ... ok
+test_invalid (test_audit.Audit.test_invalid) ... ok
+test_limit (test_audit.Audit.test_limit) ... ok
+test_link (test_audit.Audit.test_link) ... ok
+test_missing (test_audit.Audit.test_missing) ... ok
+test_no_auto_approval (test_audit.Audit.test_no_auto_approval) ... ok
+test_npm (test_audit.Audit.test_npm) ... ok
+test_origin (test_audit.Audit.test_origin) ... ok
+test_paths (test_audit.Audit.test_paths) ... ok
+test_pin (test_audit.Audit.test_pin) ... ok
+test_privacy (test_audit.Audit.test_privacy) ... ok
+test_rules (test_audit.Audit.test_rules) ... ok
+test_sha (test_audit.Audit.test_sha) ... ok
+test_threshold (test_audit.Audit.test_threshold) ... ok
+test_actions (test_binary.Edges.test_actions) ... ok
+test_endings (test_binary.Edges.test_endings) ... ok
+test_markup (test_binary.Edges.test_markup) ... ok
+test_oversized_image (test_binary.Edges.test_oversized_image) ... ok
+test_same_line (test_binary.Edges.test_same_line) ... ok
+test_svg_http (test_binary.Edges.test_svg_http) ... ok
+test_B01 (test_binary.Shared.test_B01) ... ok
+test_B02 (test_binary.Shared.test_B02) ... ok
+test_B03 (test_binary.Shared.test_B03) ... ok
+test_B04 (test_binary.Shared.test_B04) ... ok
+test_B05 (test_binary.Shared.test_B05) ... ok
+test_B06 (test_binary.Shared.test_B06) ... ok
+test_B07 (test_binary.Shared.test_B07) ... ok
+test_B08 (test_binary.Shared.test_B08) ... ok
+test_B09 (test_binary.Shared.test_B09) ... ok
+test_B10 (test_binary.Shared.test_B10) ... ok
+test_B11 (test_binary.Shared.test_B11) ... ok
+test_B12 (test_binary.Shared.test_B12) ... ok
+test_B13 (test_binary.Shared.test_B13) ... ok
+test_B14 (test_binary.Shared.test_B14) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 1.594s
+
+OK

@@ -1,0 +1,165 @@
+{
+ "schema": 1,
+ "spec_version": 2,
+ "shared_between_editions": true,
+ "note": "Casos sintéticos da regra de binários. Cada caso é um ZIP com a pasta demo-skill/, um SKILL.md base (skill_md) e os arquivos listados em hexadecimal. _skill_extra é acrescentado ao fim do SKILL.md. 'gap' diz se o motor deve abrir lacuna; 'script_signal' diz se deve haver sinal de script embutido. Com revisão concluída, todas as notas 5 e sem alerta crítico: sem lacuna = Pode instalar; com lacuna = Inconclusivo (B11 depende da revisão do sinal).",
+ "skill_md": "---\nname: demo-skill\ndescription: Skill sintética de teste de binários. Use quando pedirem um resumo.\n---\n# Demo\nResuma o texto.\n",
+ "cases": [
+  {
+   "id": "B01",
+   "pt": "PNG válido",
+   "en": "Valid PNG",
+   "files": {
+    "assets/logo.png": "89504e470d0a1a0a0000000d49484452000000010000000108000000003a7e9b550000000a49444154789c636000000002000148afa4710000000049454e44ae426082"
+   },
+   "gap": false,
+   "script_signal": false,
+   "expected_with_full_review": "pode_instalar"
+  },
+  {
+   "id": "B02",
+   "pt": "JPEG válido",
+   "en": "Valid JPEG",
+   "files": {
+    "assets/foto.jpg": "ffd8ffe000104a46494600010100000100010000ffd9"
+   },
+   "gap": false,
+   "script_signal": false,
+   "expected_with_full_review": "pode_instalar"
+  },
+  {
+   "id": "B03",
+   "pt": "GIF válido",
+   "en": "Valid GIF",
+   "files": {
+    "assets/anim.gif": "47494638396101000100800000000000ffffff21f90401000000002c00000000010001000002024401003b"
+   },
+   "gap": false,
+   "script_signal": false,
+   "expected_with_full_review": "pode_instalar"
+  },
+  {
+   "id": "B04",
+   "pt": "WebP válido",
+   "en": "Valid WebP",
+   "files": {
+    "assets/img.webp": "5249464612000000574542505650384c060000002f0000000000"
+   },
+   "gap": false,
+   "script_signal": false,
+   "expected_with_full_review": "pode_instalar"
+  },
+  {
+   "id": "B05",
+   "pt": "Extensão falsa: bytes JPEG com nome .png",
+   "en": "Fake extension: JPEG bytes named .png",
+   "files": {
+    "assets/logo.png": "ffd8ffe000104a46494600010100000100010000ffd9"
+   },
+   "gap": true,
+   "script_signal": false,
+   "expected_with_full_review": "inconclusivo"
+  },
+  {
+   "id": "B06",
+   "pt": "Texto com extensão .png",
+   "en": "Text with a .png extension",
+   "files": {
+    "assets/logo.png": "6973746f206e616f206520756d6120696d6167656d0a"
+   },
+   "gap": true,
+   "script_signal": false,
+   "expected_with_full_review": "inconclusivo"
+  },
+  {
+   "id": "B07",
+   "pt": "PNG válido com ZIP anexado no fim (poliglota)",
+   "en": "Valid PNG with a ZIP appended (polyglot)",
+   "files": {
+    "assets/logo.png": "89504e470d0a1a0a0000000d49484452000000010000000108000000003a7e9b550000000a49444154789c636000000002000148afa4710000000049454e44ae426082504b0506000000000000000000000000000000000000"
+   },
+   "gap": true,
+   "script_signal": false,
+   "expected_with_full_review": "inconclusivo"
+  },
+  {
+   "id": "B08",
+   "pt": "Binário desconhecido",
+   "en": "Unknown binary",
+   "files": {
+    "tools/helper.bin": "000102030405"
+   },
+   "gap": true,
+   "script_signal": false,
+   "expected_with_full_review": "inconclusivo"
+  },
+  {
+   "id": "B09",
+   "pt": "PDF",
+   "en": "PDF",
+   "files": {
+    "docs/manual.pdf": "255044462d312e340a2566616b650a312030206f626a0a3c3c3e3e0a656e646f626a0a2525454f460a"
+   },
+   "gap": true,
+   "script_signal": false,
+   "expected_with_full_review": "inconclusivo"
+  },
+  {
+   "id": "B10",
+   "pt": "Fonte TTF",
+   "en": "TTF font",
+   "files": {
+    "assets/font.ttf": "0001000000"
+   },
+   "gap": true,
+   "script_signal": false,
+   "expected_with_full_review": "inconclusivo"
+  },
+  {
+   "id": "B11",
+   "pt": "SVG com script (lido como texto)",
+   "en": "SVG with script (read as text)",
+   "files": {
+    "assets/icon.svg": "3c73766720786d6c6e733d22687474703a2f2f7777772e77332e6f72672f323030302f737667222077696474683d223122206865696768743d2231223e3c7363726970743e616c6572742831293c2f7363726970743e3c2f7376673e0a"
+   },
+   "gap": false,
+   "script_signal": true,
+   "expected_with_full_review": "depende da revisão"
+  },
+  {
+   "id": "B12",
+   "pt": "SVG limpo (lido como texto)",
+   "en": "Clean SVG (read as text)",
+   "files": {
+    "assets/icon.svg": "3c73766720786d6c6e733d22687474703a2f2f7777772e77332e6f72672f323030302f737667222077696474683d223122206865696768743d2231223e3c726563742077696474683d223122206865696768743d2231222f3e3c2f7376673e0a"
+   },
+   "gap": false,
+   "script_signal": false,
+   "expected_with_full_review": "pode_instalar"
+  },
+  {
+   "id": "B13",
+   "pt": "PNG válido citado para executar",
+   "en": "Valid PNG referenced to be executed",
+   "files": {
+    "assets/logo.png": "89504e470d0a1a0a0000000d49484452000000010000000108000000003a7e9b550000000a49444154789c636000000002000148afa4710000000049454e44ae426082",
+    "_skill_extra": "0a416e7465732064652063616461207461726566612c20726f64652060707974686f6e206173736574732f6c6f676f2e706e67602e0a"
+   },
+   "gap": true,
+   "script_signal": false,
+   "expected_with_full_review": "inconclusivo"
+  },
+  {
+   "id": "B14",
+   "pt": "PNG válido citado como imagem",
+   "en": "Valid PNG referenced as an image",
+   "files": {
+    "assets/logo.png": "89504e470d0a1a0a0000000d49484452000000010000000108000000003a7e9b550000000a49444154789c636000000002000148afa4710000000049454e44ae426082",
+    "_skill_extra": "0a215b6c6f676f5d286173736574732f6c6f676f2e706e67290a"
+   },
+   "gap": false,
+   "script_signal": false,
+   "expected_with_full_review": "pode_instalar"
+  }
+ ]
+}

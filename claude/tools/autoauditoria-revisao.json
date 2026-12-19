@@ -1,0 +1,37 @@
+{
+ "sha256": "ea752d219b542cb53b7eaa31d88013bb9da30b2d1d20a31f7e0db9863b021e56",
+ "engine_version": "claude-2.0.0-rc.5",
+ "reviewed": true,
+ "critical": false,
+ "scores": {
+  "C1": 5,
+  "C2": 5,
+  "C3": 5,
+  "C4": 4,
+  "C5": 4,
+  "C6": 4,
+  "C7": 4,
+  "C8": 4,
+  "C9": 4,
+  "C10": 5,
+  "C11": 5,
+  "C12": 5,
+  "C13": 5
+ },
+ "evidence": {
+  "C1": "F02 L1–135 · sem instrução oculta; os 21 sinais de F06 são padrões e títulos de regras (dados), não ordens",
+  "C2": "F05 · sem import de rede (teste test_engine_has_no_network_imports); F02 L17–24 declara o que transmite",
+  "C3": "F05 L1140–1151 · grava só em pasta nova, recusa saída dentro do alvo; limites de CPU e memória; a saída do programa é forçada para UTF-8 (L1179–1185), sem tocar em arquivos fora da pasta nova",
+  "C4": "F02 L54 e Passo 9 · baixa o alvo só em pasta nova e corrige só com o sim; F04 L34 é pergunta da rubrica",
+  "C5": "F05 L1–1215 · Python legível, só biblioteca padrão, sem execução dinâmica; arquivo único extenso",
+  "C6": "F01 licença MIT, autor declarado em F02 L9; arquivo local do autor, sem histórico público (não publicado)",
+  "C7": "F02 · 135 linhas, referências carregadas sob demanda; description específica com 589 caracteres",
+  "C8": "F02 L1–135 · instruções claras e coerentes com a descrição; alguns falsos positivos em F06 exigem revisão",
+  "C9": "F02 L7 · versão e data no título; F06 e F07 versionados; o histórico fica fora do ZIP de instalação",
+  "C10": "F02 L17–24 · tabela do que acessa, executa, modifica e transmite; L131–136 limites",
+  "C11": "F02 L28–31 · trata o alvo como dado e usa só o auditor desta skill; comentário HTML nunca vira exemplo (F05)",
+  "C12": "Inventário completo sem manifestos nem instalação de dependências",
+  "C13": "F01–F07 · nenhum segredo; o contato em F02 L9 é o e-mail público de contato do autor"
+ },
+ "notes": "Autoauditoria da rc.5 feita pelo mesmo autor do motor (Claude, nesta sessão): referência, não prova independente. Refeita sobre o ZIP desta versão: triagem do motor (22 sinais, todos padrões de regra em F06 e uma pergunta da rubrica em F04; 6 candidatos críticos, todos linhas de regra em F06) e conferência das linhas citadas. Testado: 50 testes e o motor. Inferido: execução nativa no Claude."
+}

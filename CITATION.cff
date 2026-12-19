@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Skill Trust Score"
+type: software
+abstract: "Vets AI agent skills before installation: reads a skill without running it and returns a verdict from a 1-5 score in 13 categories. Independent Claude and ChatGPT editions."
+authors:
+  - family-names: "Paim Neto"
+    given-names: "José Roberto"
+repository-code: "https://github.com/netopaim-ai/skill-trust-score"
+license: MIT
+keywords:
+  - agent skills
+  - claude skills
+  - chatgpt skills
+  - ai security
+  - supply chain security
+  - prompt injection

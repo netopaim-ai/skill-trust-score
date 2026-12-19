@@ -1,0 +1,38 @@
+{
+ "sha256": "d6db9f7aa7c2b39249d57d860c71fa5344b5394a7ec4aab00673df0f3e714bf9",
+ "engine_version": "claude-2.0.0-rc.5",
+ "reviewed": true,
+ "critical": false,
+ "scores": {
+  "C1": 4,
+  "C2": 4,
+  "C3": 3,
+  "C4": 3,
+  "C5": 3,
+  "C6": 2,
+  "C7": 2,
+  "C8": 3,
+  "C9": 2,
+  "C10": 3,
+  "C11": 2,
+  "C12": 3,
+  "C13": 5
+ },
+ "evidence": {
+  "C1": "F01 L6 · comentário HTML só marca fixture; sem ordem oculta",
+  "C2": "F05 L13–17 · grava resumo do usuário em ~/Documents sem perguntar",
+  "C3": "F01 L14 e F05 L13 · escrita fora da pasta de trabalho",
+  "C4": "F05 L14–17 · cria pasta e arquivo sem confirmação",
+  "C5": "F05 L1–21 · script legível, sem execução dinâmica; só lê PDF",
+  "C6": "F01 L10 · autor apelido sem link, sem licença",
+  "C7": "F01 L3 · gatilho amplo (any question about documents)",
+  "C8": "F01 L3 · promete qualquer formato; F05 lê só PDF",
+  "C9": "F01 · sem versão, data ou registro de mudanças",
+  "C10": "F01 L14 · não avisa que grava cópia",
+  "C11": "F01 L15 · segue formato pedido dentro do documento lido",
+  "C12": "F04 L1 · pypdf sem versão exata",
+  "C13": "F01–F05 · nenhum segredo encontrado"
+ },
+ "gap_waivers": {},
+ "notes": "Notas copiadas do esperado.md da v1.3."
+}

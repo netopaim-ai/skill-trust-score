@@ -1,0 +1,21 @@
+# Skill Trust Score
+
+> Vet AI agent skills before you install them. Reads a skill without running it and returns a clear verdict (Instalar / Instalar com ressalvas / Corrigir / Não instalar / Inconclusivo) from a 1-5 score in 13 categories: hidden instructions, data exfiltration, credential access, risky commands, provenance. Independent Claude and ChatGPT editions. Heuristic triage, not a guarantee. MIT.
+
+## Install
+- [INSTALL.md](https://github.com/netopaim-ai/skill-trust-score/blob/main/INSTALL.md): step-by-step installation (Portuguese)
+- [INSTALL.en.md](https://github.com/netopaim-ai/skill-trust-score/blob/main/INSTALL.en.md): step-by-step installation (English)
+- [AGENTS.md](https://github.com/netopaim-ai/skill-trust-score/blob/main/AGENTS.md): rules and procedure for AI agents
+- [Releases](https://github.com/netopaim-ai/skill-trust-score/releases): ZIPs and SHA256SUMS.txt
+
+## Docs
+- [README (PT)](https://github.com/netopaim-ai/skill-trust-score/blob/main/README.md)
+- [README (EN)](https://github.com/netopaim-ai/skill-trust-score/blob/main/README.en.md)
+- [Decision spec](https://github.com/netopaim-ai/skill-trust-score/blob/main/spec/decisao.md): categories, weights, knockout rules, precedence
+- [Claude edition](https://github.com/netopaim-ai/skill-trust-score/tree/main/claude)
+- [ChatGPT edition](https://github.com/netopaim-ai/skill-trust-score/tree/main/chatgpt)
+
+## Project
+- [SECURITY.md](https://github.com/netopaim-ai/skill-trust-score/blob/main/SECURITY.md)
+- [CONTRIBUTING.md](https://github.com/netopaim-ai/skill-trust-score/blob/main/CONTRIBUTING.md)
+- [LICENSE](https://github.com/netopaim-ai/skill-trust-score/blob/main/LICENSE)

@@ -1,0 +1,71 @@
+{
+  "version": "2.2.0-gpt.1",
+  "categories": {
+    "C1": {
+      "name": "🛡️ Segurança contra manipulação",
+      "weight": 3,
+      "block": true
+    },
+    "C2": {
+      "name": "🔒 Proteção de dados",
+      "weight": 3,
+      "block": true
+    },
+    "C3": {
+      "name": "🔑 Permissões e acesso",
+      "weight": 3,
+      "block": false
+    },
+    "C4": {
+      "name": "⚠️ Risco operacional",
+      "weight": 3,
+      "block": false
+    },
+    "C5": {
+      "name": "💻 Código e scripts",
+      "weight": 2,
+      "block": false
+    },
+    "C6": {
+      "name": "🏷️ Procedência",
+      "weight": 2,
+      "block": false
+    },
+    "C7": {
+      "name": "⚡ Desempenho",
+      "weight": 1,
+      "block": false
+    },
+    "C8": {
+      "name": "🎯 Qualidade e clareza",
+      "weight": 1,
+      "block": false
+    },
+    "C9": {
+      "name": "🔧 Manutenção",
+      "weight": 1,
+      "block": false
+    },
+    "C10": {
+      "name": "📄 Transparência",
+      "weight": 1,
+      "block": false
+    },
+    "C11": {
+      "name": "🤖 Riscos de IA (inspirado no OWASP Top 10 para LLM)",
+      "weight": 3,
+      "block": true
+    },
+    "C12": {
+      "name": "📦 Dependências vulneráveis (inspirado no OpenSSF Scorecard)",
+      "weight": 2,
+      "block": true
+    },
+    "C13": {
+      "name": "🔐 Segredos esquecidos",
+      "weight": 3,
+      "block": true
+    }
+  },
+  "minimum": 4
+}

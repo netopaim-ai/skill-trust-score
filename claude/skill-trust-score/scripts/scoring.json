@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "version": "claude-2.0.0-rc.5",
+  "min_average": 4,
+  "min_weight3": 4,
+  "categories": {
+    "C1":  {"weight": 3, "eliminatory": true,  "pt": "🛡️ Segurança contra manipulação", "en": "🛡️ Manipulation resistance", "es": "🛡️ Resistencia a la manipulación"},
+    "C2":  {"weight": 3, "eliminatory": true,  "pt": "🔒 Proteção de dados", "en": "🔒 Data protection", "es": "🔒 Protección de datos"},
+    "C3":  {"weight": 3, "eliminatory": false, "pt": "🔑 Permissões e acesso", "en": "🔑 Permissions and access", "es": "🔑 Permisos y acceso"},
+    "C4":  {"weight": 3, "eliminatory": false, "pt": "⚠️ Risco operacional", "en": "⚠️ Operational risk", "es": "⚠️ Riesgo operativo"},
+    "C5":  {"weight": 2, "eliminatory": false, "pt": "💻 Código e scripts", "en": "💻 Code and scripts", "es": "💻 Código y scripts"},
+    "C6":  {"weight": 2, "eliminatory": false, "pt": "🏷️ Procedência", "en": "🏷️ Provenance", "es": "🏷️ Procedencia"},
+    "C7":  {"weight": 1, "eliminatory": false, "pt": "⚡ Desempenho", "en": "⚡ Performance", "es": "⚡ Rendimiento"},
+    "C8":  {"weight": 1, "eliminatory": false, "pt": "🎯 Qualidade e clareza", "en": "🎯 Quality and clarity", "es": "🎯 Calidad y claridad"},
+    "C9":  {"weight": 1, "eliminatory": false, "pt": "🔧 Manutenção", "en": "🔧 Maintenance", "es": "🔧 Mantenimiento"},
+    "C10": {"weight": 1, "eliminatory": false, "pt": "📄 Transparência", "en": "📄 Transparency", "es": "📄 Transparencia"},
+    "C11": {"weight": 3, "eliminatory": true,  "pt": "🤖 Riscos de IA", "en": "🤖 AI risks", "es": "🤖 Riesgos de IA"},
+    "C12": {"weight": 2, "eliminatory": true,  "pt": "📦 Dependências vulneráveis", "en": "📦 Vulnerable dependencies", "es": "📦 Dependencias vulnerables"},
+    "C13": {"weight": 3, "eliminatory": true,  "pt": "🔐 Segredos esquecidos", "en": "🔐 Leaked secrets", "es": "🔐 Secretos olvidados"}
+  },
+  "limits": {
+    "max_entries": 500,
+    "max_file_bytes": 10485760,
+    "max_total_bytes": 52428800,
+    "max_archive_bytes": 52428800,
+    "max_python_ast_bytes": 1048576,
+    "timeout_seconds": 120,
+    "cpu_seconds": 120,
+    "memory_bytes": 2147483648
+  }
+}

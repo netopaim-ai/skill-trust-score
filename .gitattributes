@@ -1,0 +1,6 @@
+# Quebras de linha sempre LF: os hashes por arquivo dos pacotes e a base compartilhada dependem dos bytes.
+* text=auto eol=lf
+# Bases compartilhadas: nunca normalizar (os testes conferem o SHA-256 do arquivo).
+**/casos-binarios.json -text
+**/casos-referencia.json -text
+*.zip binary

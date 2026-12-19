@@ -1,0 +1,39 @@
+name: Testes
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  claude:
+    timeout-minutes: 10
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - run: python3 -I -B -m unittest discover -s tests -v
+        working-directory: claude
+  chatgpt:
+    timeout-minutes: 10
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - run: python3 -B -m unittest discover -s tests -v
+        working-directory: chatgpt
+  conformidade:
+    timeout-minutes: 10
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Bases compartilhadas idênticas à cópia canônica de spec/
+        run: |
+          cmp spec/casos-binarios.json claude/spec/casos-binarios.json
+          cmp spec/casos-binarios.json chatgpt/tests/casos-binarios.json
+          cmp spec/casos-referencia.json claude/spec/casos-referencia.json
+          cmp spec/decisao.md claude/spec/decisao.md
+          echo "da199b3391c39f524a13b26a9117f73820b49fdbb2684229b2e3e9b51ff6dd83  spec/casos-binarios.json" | sha256sum -c -
+      - name: Mesmo parecer nas duas edições (14 casos, bordas e casos de referência)
+        run: python3 -I -B -X utf8 tools/conferir-edicoes.py .

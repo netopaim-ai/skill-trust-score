@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.zip
+.env
+reports/
+review*.json
+report.json

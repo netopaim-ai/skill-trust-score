@@ -1,0 +1,35 @@
+name: Falso positivo ou negativo / False positive or negative
+description: Skill boa marcada como risco, ou skill perigosa que passou. / Good skill flagged, or dangerous skill missed.
+labels: [triagem, false-result]
+body:
+  - type: markdown
+    attributes:
+      value: "Use um **caso mínimo e sintético**. Nunca anexe segredos nem skills de terceiros que não possa compartilhar. / Use a **minimal synthetic case**. No secrets."
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo / Type
+      options: [Falso positivo / False positive, Falso negativo / False negative]
+    validations: {required: true}
+  - type: dropdown
+    id: edicao
+    attributes:
+      label: Edição / Edition
+      options: [Claude, ChatGPT, Ambas / Both]
+    validations: {required: true}
+  - type: input
+    id: versao
+    attributes:
+      label: Versão / Version
+    validations: {required: true}
+  - type: textarea
+    id: caso
+    attributes:
+      label: Caso mínimo / Minimal case
+      description: Trecho que reproduz o resultado. / Snippet that reproduces it.
+    validations: {required: true}
+  - type: textarea
+    id: parecer
+    attributes:
+      label: Parecer obtido e esperado / Verdict obtained and expected
+    validations: {required: true}
